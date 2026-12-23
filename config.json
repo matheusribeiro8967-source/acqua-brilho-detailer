@@ -1,0 +1,59 @@
+{
+  "nome": "Acqua Brilho Detailer",
+  "slogan": "Estética automotiva premium",
+  "whatsapp": "5511949898896",
+  "instagram": "@acquabrilhodetailer",
+  "endereco": "Sao Paulo - SP",
+  "horario": {
+    "abre": "08:00",
+    "fecha": "18:00",
+    "intervaloMin": 180,
+    "diasFechados": [
+      2
+    ]
+  },
+  "servicos": [
+    {
+      "id": "lav-simples",
+      "icone": "💧",
+      "nome": "Lavagem Completa",
+      "desc": "Lavagem externa e interna detalhada, pretinho nos pneus e acabamento.",
+      "preco": "R$ 100"
+    },
+    {
+      "id": "lav-detalhada",
+      "icone": "✨",
+      "nome": "Lavagem Detalhada",
+      "desc": "Limpeza profunda de caixas de roda, frestas, painel e portas.",
+      "preco": "R$ 180"
+    },
+    {
+      "id": "polimento",
+      "icone": "🔷",
+      "nome": "Polimento Técnico",
+      "desc": "Remoção de riscos leves e recuperação do brilho da pintura.",
+      "preco": "A partir de R$ 350"
+    },
+    {
+      "id": "vitrificacao",
+      "icone": "🛡️",
+      "nome": "Vitrificação",
+      "desc": "Proteção cerâmica da pintura com brilho intenso e efeito hidrofóbico.",
+      "preco": "Em breve"
+    },
+    {
+      "id": "higienizacao",
+      "icone": "🧼",
+      "nome": "Higienização Interna",
+      "desc": "Limpeza de bancos, carpetes e teto, com remoção de odores.",
+      "preco": "A partir de R$ 250"
+    },
+    {
+      "id": "cristalizacao",
+      "icone": "💎",
+      "nome": "Cristalização de Vidros",
+      "desc": "Repelência de água nos vidros para mais segurança na chuva.",
+      "preco": "R$ 50"
+    }
+  ]
+}

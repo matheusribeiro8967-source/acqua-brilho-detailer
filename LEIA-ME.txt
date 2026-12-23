@@ -1,0 +1,5 @@
+1) npm.cmd install
+2) npm.cmd start
+3) Abra http://localhost:3000
+Edite config.json (nome, whatsapp 55+DDD+numero, servicos, horarios). Coloque sua logo em public/logo.png.
+Render: Build 'npm install' | Start 'npm start' | variavel ADMIN_PASS opcional (ver: /api/admin?senha=SENHA)

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acqua Brilho Detailer | Estética Automotiva</title>
+<meta name="description" content="Estética automotiva premium: lavagem detalhada, polimento, vitrificação e higienização. Agende online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<a class="insta-float" href="https://instagram.com/acquabrilhodetailer" target="_blank" rel="noopener" aria-label="Instagram">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill="#000"/>
+  </svg>
+</a>
+
+<style>
+  .insta-float{
+    position:fixed; right:20px; bottom:96px; z-index:999;
+    width:56px; height:56px; border-radius:50%;
+    background:#7dd3fc; display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 18px rgba(125,211,252,.5);
+    transition:transform .2s;
+  }
+  .insta-float:hover{ transform:scale(1.1); }
+</style>
+<body>
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand"><img src="logo.png" alt="" onerror="this.style.display='none'"><span id="brandName">Acqua Brilho</span></a>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#processo">Como funciona</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#agendar" class="btn btn-sm">Agendar</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="glow"></div>
+  <div class="container hero-in">
+    <span class="pill">● Estética automotiva premium</span>
+    <h1>Seu carro com <em>brilho</em> de showroom.</h1>
+    <p>Lavagem detalhada, polimento, vitrificação e muito mais. Escolha o serviço, o dia e o horário em menos de 1 minuto.</p>
+    <div class="hero-cta">
+      <a href="#agendar" class="btn">Agendar horário</a>
+      <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+    </div>
+    <ul class="stats">
+      <li><b>100%</b><span>Produtos premium</span></li>
+      <li><b>1 min</b><span>Para agendar</span></li>
+      <li><b>Seg–Sáb</b><span>Atendimento</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="servicos">
+  <div class="container">
+    <p class="eyebrow">Serviços</p>
+    <h2>Cuidado completo para o seu carro</h2>
+    <div class="grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<section class="section alt" id="processo">
+  <div class="container">
+    <p class="eyebrow">Como funciona</p>
+    <h2>Agendar é simples</h2>
+    <div class="steps">
+      <div class="step"><span>01</span><h3>Escolha o serviço</h3><p>Selecione o que seu carro precisa.</p></div>
+      <div class="step"><span>02</span><h3>Marque dia e hora</h3><p>Veja só os horários livres.</p></div>
+      <div class="step"><span>03</span><h3>Confirme no WhatsApp</h3><p>Enviamos tudo pronto para a gente.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="agendar">
+  <div class="container narrow">
+    <p class="eyebrow">Agendamento</p>
+    <h2>Reserve seu horário</h2>
+    <form id="form" class="card form" novalidate>
+      <div class="field full">
+        <label>1. Serviço</label>
+        <div class="chips" id="serviceChips"></div>
+      </div>
+      <div class="field">
+        <label for="data">2. Data</label>
+        <input type="date" id="data" required>
+        <small id="dateMsg"></small>
+      </div>
+      <div class="field full">
+        <label>3. Horário</label>
+        <div class="slots" id="slots"><p class="muted">Escolha uma data para ver os horários.</p></div>
+      </div>
+      <div class="field"><label for="nome">Seu nome</label><input id="nome" required autocomplete="name" placeholder="Nome completo"></div>
+      <div class="field"><label for="telefone">WhatsApp</label><input id="telefone" required inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999"></div>
+      <div class="field"><label for="carro">Carro</label><input id="carro" required placeholder="Ex: Honda Civic 2020"></div>
+      <div class="field"><label for="placa">Placa (opcional)</label><input id="placa" maxlength="8" placeholder="ABC1D23"></div>
+      <div class="field full"><label for="obs">Observações (opcional)</label><textarea id="obs" rows="3" placeholder="Algo que devemos saber?"></textarea></div>
+      <div class="summary full" id="summary"></div>
+      <p class="error full" id="error"></p>
+      <button class="btn full" type="submit" id="submitBtn">Confirmar e enviar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container narrow">
+    <p class="eyebrow">Dúvidas</p>
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como funciona a confirmação?</summary><p>Após agendar, o WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p></details>
+    <details><summary>Quanto tempo leva cada serviço?</summary><p>Depende do serviço e do estado do veículo. Combinamos o prazo no WhatsApp.</p></details>
+    <details><summary>Posso remarcar?</summary><p>Sim, é só avisar pelo WhatsApp com antecedência.</p></details>
+    <details><summary>Quais formas de pagamento?</summary><p>Pix, cartão e dinheiro.</p></details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container foot">
+    <div><b id="footName"></b><p class="muted" id="footAddr"></p></div>
+    <div><p class="muted" id="footInsta"></p><p class="muted">Seg–Sáb · <span id="footHours"></span></p></div>
+  </div>
+</footer>
+
+<a class="wpp" id="wppFloat" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="#000"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 23.7a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.800 1.200 1.200-3.700-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7 0a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.400 3.400 14.600 14.600 0 0 0 5.600 4.900c2.100.9 2.900 1 4 .8a3.400 3.400 0 0 0 2.200-1.600 2.700 2.700 0 0 0 .2-1.600c-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+<script src="app.js"></script>
+</body>
+</html>
